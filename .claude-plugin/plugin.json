@@ -1,0 +1,16 @@
+{
+  "name": "loopsmith",
+  "version": "0.1.0",
+  "description": "Self-evolving agent harness template: initializes production-grade harnesses for new and existing projects, runs cost-effective incremental work loops with maker/checker separation, designs project-specific subagents, discovers skills via the open skills ecosystem, and evolves its own harness from session evidence.",
+  "author": {
+    "name": "Miguel"
+  },
+  "keywords": [
+    "harness-engineering",
+    "loop-engineering",
+    "subagents",
+    "self-evolving",
+    "cost-effective"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,26 @@
+{
+  "SessionStart": [
+    {
+      "matcher": "",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/bearings.sh",
+          "timeout": 15
+        }
+      ]
+    }
+  ],
+  "Stop": [
+    {
+      "matcher": "",
+      "hooks": [
+        {
+          "type": "prompt",
+          "prompt": "If this project contains a loopsmith harness (feature_list.json and PROGRESS.md at the repo root) AND code or harness files were modified in this session, check clean-state before finishing: (1) PROGRESS.md has a session record for this session, (2) any feature flipped to passing has a harness-verifier PASS and recorded evidence, (3) work is committed, (4) exactly zero or one feature is in_progress. If any check fails, block and state which check failed and what to do. If no harness exists or nothing was modified, approve silently.",
+          "timeout": 30
+        }
+      ]
+    }
+  ]
+}
